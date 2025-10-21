@@ -1,0 +1,201 @@
+/* src/SignInPage.css */
+.signin-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #476778;
+}
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 18px;
+    color: #476778;
+}
+
+.input-group input {
+    width: 92%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.password-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.password-container input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.eye-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #476778;
+}
+
+.remember-me-container {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: #476778;
+}
+
+.remember-me-container label {
+    display: flex;
+    font-size: 15px;
+    color: #476778;
+}
+
+.remember-me-container input {
+    height: 16px;
+    width: auto;
+    margin-right: 10px;
+    color: #476778;
+}
+
+.submit-button {
+    background-color: #476778;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #35505d;
+}
+.submit-button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.forgot-password span {
+    font-size: 16px;
+    color: #476778;
+}
+
+.forgot-password a {
+    color: #476778;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.forgot-password a:hover {
+    color: #35505d;
+}
+
+.signup-link span {
+    font-size: 16px;
+    color: #476778;
+}
+
+.signup-link a {
+    color: #476778;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    color: #35505d;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .signin-container {
+        max-width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+    }
+
+    .input-group input {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .signin-button {
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    .signup-link span {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .signin-container {
+        max-width: 100%;
+        margin: 10px;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .input-group label {
+        font-size: 12px;
+    }
+
+    .input-group input {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+    .signin-button {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    .signup-link span {
+        font-size: 12px;
+    }
+
+    .signup-link a {
+        font-size: 12px;
+    }
+
+    .eye-icon {
+        font-size: 16px;
+    }
+}
